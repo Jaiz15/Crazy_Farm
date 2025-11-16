@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_farmland",
+  "textures": {
+    "dirt": "crazyfarming:block/farmsoil_side",
+    "top": "crazyfarming:block/farmsoil_dry_compost"
+  }
+}

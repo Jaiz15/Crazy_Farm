@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "hydration=0,composted=false": {
+      "model": "crazyfarming:block/farmsoil_dry"
+    },
+    "hydration=1,composted=false": {
+      "model": "crazyfarming:block/farmsoil_damp"
+    },
+    "hydration=2,composted=false": {
+      "model": "crazyfarming:block/farmsoil_wet"
+    },
+    "hydration=3,composted=false": {
+      "model": "crazyfarming:block/farmsoil_hydrated"
+    },
+    "hydration=4,composted=false": {
+      "model": "crazyfarming:block/farmsoil_flooded"
+    },
+    "hydration=0,composted=true": {
+      "model": "crazyfarming:block/farmsoil_dry_compost"
+    },
+    "hydration=1,composted=true": {
+      "model": "crazyfarming:block/farmsoil_damp_compost"
+    },
+    "hydration=2,composted=true": {
+      "model": "crazyfarming:block/farmsoil_wet_compost"
+    },
+    "hydration=3,composted=true": {
+      "model": "crazyfarming:block/farmsoil_hydrated_compost"
+    },
+    "hydration=4,composted=true": {
+      "model": "crazyfarming:block/farmsoil_flooded_compost"
+    }
+  }
+}

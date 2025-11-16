@@ -1,0 +1,7 @@
+{
+  "parent": "crazyfarming:block/tall_crop",
+  "textures": {
+    "crop": "crazyfarming:block/wheat_crop_stage8",
+    "crop_top": "crazyfarming:block/wheat_crop_top_stage8"
+  }
+}

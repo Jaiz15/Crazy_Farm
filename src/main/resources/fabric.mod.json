@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "crazyfarming",
+	"version": "${version}",
+	"name": "CrazyFarming",
+	"description": "Over complicating minecraft farming",
+	"authors": [
+		"Jaiz"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/crazyfarming/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"jaiz.crazyfarming.CrazyFarming"
+		],
+		"client": [
+			"jaiz.crazyfarming.CrazyFarmingClient"
+		],
+		"fabric-datagen": [
+			"jaiz.crazyfarming.CrazyFarmingDataGenerator"
+		]
+	},
+	"mixins": [
+		"crazyfarming.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

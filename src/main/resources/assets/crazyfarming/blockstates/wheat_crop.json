@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "crazyfarming:block/wheat_crop_stage0"
+    },
+    "stage=1": {
+      "model": "crazyfarming:block/wheat_crop_stage1"
+    },
+    "stage=2": {
+      "model": "crazyfarming:block/wheat_crop_stage2"
+    },
+    "stage=3": {
+      "model": "crazyfarming:block/wheat_crop_stage3"
+    },
+    "stage=4": {
+      "model": "crazyfarming:block/wheat_crop_stage4"
+    },
+    "stage=5": {
+      "model": "crazyfarming:block/wheat_crop_stage5"
+    },
+    "stage=6": {
+      "model": "crazyfarming:block/wheat_crop_stage6"
+    },
+    "stage=7": {
+      "model": "crazyfarming:block/wheat_crop_stage7"
+    },
+    "stage=8": {
+      "model": "crazyfarming:block/wheat_crop_stage8"
+    },
+    "stage=9": {
+      "model": "crazyfarming:block/wheat_crop_stage9"
+    }
+  }
+}

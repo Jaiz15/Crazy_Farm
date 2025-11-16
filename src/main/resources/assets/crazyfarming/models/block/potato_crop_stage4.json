@@ -1,0 +1,7 @@
+{
+  "parent": "crazyfarming:block/tall_crop",
+  "textures": {
+    "crop": "crazyfarming:block/potato_crop_stage4",
+    "crop_top": "crazyfarming:block/potato_crop_top_stage4"
+  }
+}

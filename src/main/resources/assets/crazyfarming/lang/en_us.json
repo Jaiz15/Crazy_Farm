@@ -1,0 +1,35 @@
+{
+  "itemgroup.farm": "Crazy Farming",
+
+  "item.crazyfarming.shriveled_carrot": "Shriveled Carrot",
+  "item.crazyfarming.big_carrot": "Big Carrot",
+  "item.crazyfarming.regular_carrot": "Carrot",
+  "item.crazyfarming.rotten_carrot": "Rotten Carrot",
+
+  "item.crazyfarming.shriveled_potato": "Shriveled Potato",
+  "item.crazyfarming.big_potato": "Big Potato",
+  "item.crazyfarming.regular_potato": "Potato",
+  "item.crazyfarming.rotten_potato": "Rotten Potato",
+
+  "item.crazyfarming.shriveled_beetroot": "Shriveled Beetroot",
+  "item.crazyfarming.big_beetroot": "Big Beetroot",
+  "item.crazyfarming.regular_beetroot": "Beetroot",
+  "item.crazyfarming.rotten_beetroot": "Rotten Beetroot",
+
+  "item.crazyfarming.regular_wheat": "Wheat",
+  "item.crazyfarming.rotten_wheat": "Rotten Wheat",
+  "item.crazyfarming.regular_wheat_seeds": "Wheat Seeds",
+  "item.crazyfarming.regular_beetroot_seeds": "Beetroot Seeds",
+
+  "item.crazyfarming.watering_can": "Watering Can",
+
+  "block.crazyfarming.farmsoil": "Farm Soil",
+  "block.crazyfarming.sprinkler": "Sprinkler",
+
+  "block.crazyfarming.carrot_crop": "Carrot Crop",
+  "block.crazyfarming.potato_crop": "Potato Crop",
+  "block.crazyfarming.wheat_crop": "Wheat Crop",
+  "block.crazyfarming.beetroot_crop": "Beetroot Crop"
+
+
+}

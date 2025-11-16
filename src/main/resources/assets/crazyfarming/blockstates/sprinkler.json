@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "sprinkler=1": {
+      "model": "crazyfarming:block/sprinkler_01"
+    },
+    "sprinkler=2": {
+      "model": "crazyfarming:block/sprinkler_02"
+    },
+    "sprinkler=3": {
+      "model": "crazyfarming:block/sprinkler_03"
+    },
+    "sprinkler=4": {
+      "model": "crazyfarming:block/sprinkler_04"
+    },
+    "sprinkler=5": {
+      "model": "crazyfarming:block/sprinkler_05"
+    }
+  }
+}
